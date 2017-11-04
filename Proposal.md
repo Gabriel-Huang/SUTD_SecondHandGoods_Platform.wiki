@@ -18,7 +18,7 @@ a.His/her account information
 b.His/her full history of orders (product name, price, order quantity, order date)
 c.His/her full history of feedbacks
 d.List of all the feedback he/she ranked with respect to usefulness
-> 6.	Feedback recordings: Users can rate or leave a short comment on a seller’ public profile -> one person one feedback per order. 
+> 6.	Feedback recordings: Users can rate or leave a short comment on a seller’ public profile -> No changes are allowed; only one feedback per user per product is allowed.
 > 7.	Comment ratings: users can access a seller’s public profile and rate a comment according to this seller
 > 8.	Goods browsing: Users can browse through items by selecting a specific category. A user can also specify that the results are to be sorted by price or average rating of the seller. We may also implement a keyword searching interface to make the search result more concrete.
 > 9.	Useful feedback: Comments are displayed on a seller’s profile in the order of ratings, highest on the top and lowest at the bottom.
