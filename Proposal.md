@@ -19,7 +19,7 @@ b.His/her full history of orders (product name, price, order quantity, order dat
 c.His/her full history of feedbacks
 d.List of all the feedback he/she ranked with respect to usefulness
 > 6.	Feedback recordings: Users can rate or leave a short comment on a seller’ public profile -> No changes are allowed; only one feedback per user per product is allowed.
-> 7.	Comment ratings: users can access a seller’s public profile and rate a comment according to this seller
+> 7.	Comment ratings: users can access a seller’s public profile and rate a comment according to this seller (numerical score 0,1 or 2)
 > 8.	Goods browsing: Users can browse through items by selecting a specific category. A user can also specify that the results are to be sorted by price or average rating of the seller. We may also implement a keyword searching interface to make the search result more concrete.
 > 9.	Useful feedback: Comments are displayed on a seller’s profile in the order of ratings, highest on the top and lowest at the bottom.
 > 10.	Goods recommendation: We will implement Machine Learning Algorithms to build a recommendation system. 
